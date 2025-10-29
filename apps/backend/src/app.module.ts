@@ -14,6 +14,7 @@ import { AlertsModule } from "./alerts/alerts.module";
 import { InsumosModule } from "./insumos/insumos.module";
 import { EventEmitterModule } from "@nestjs/event-emitter";
 import { SellListener } from "./listeners/sellListener";
+import { DomainModule } from './prometheus/prometheus.module';
 
 @Module({
   imports: [
@@ -33,7 +34,11 @@ import { SellListener } from "./listeners/sellListener";
     AlertsModule,
     InsumosModule,
     EventEmitterModule.forRoot(),
+    DomainModule,
+
   ],
-  providers: [SellListener],
+  providers: [
+    SellListener,
+  ],
 })
 export class AppModule {}

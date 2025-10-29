@@ -11,7 +11,6 @@ import { UpdateSaleDto } from "@shared/dto/sale/update-sale.dto";
 import { SaleWithItems } from "@shared/types/product";
 import { ESaleStatus } from "@shared/enums/product.enum";
 import { ProductsService } from "../products/products.service";
-import { SellEvent } from "src/events/sell.event";
 import { EventEmitter2 } from "@nestjs/event-emitter";
 
 @Injectable()
